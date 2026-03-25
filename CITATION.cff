@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Armenian-Language Books from ARAM"
+message: "If you use this dataset, please cite this repository and acknowledge ARAM (webaram.com)."
+type: dataset
+authors:
+  - family-names: ""
+    given-names: ""
+repository-code: "https://github.com/YOUR-USERNAME/aram-armenian-books"
+abstract: "Dataset of book metadata in Armenian language, collected from the ARAM digital library (France) for Open Data Armenia."
+keywords:
+  - Armenia
+  - books
+  - ARAM
+  - open data
+  - Armenian heritage
+  - Armenian diaspora
+  - digital humanities
+license: "See DATA_RIGHTS.md"
